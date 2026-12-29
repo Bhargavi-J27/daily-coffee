@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!--header / navbar-->
+<header>
+   <nav class="navbar section-content">
+    <a href="#" class="nav-logo">
+        
+        <h2 class="logo-text">☕Coffee</h2>
+         </a>
+         <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="#" class="nav-link">Home</a>
+            </li>
+             <li class="nav-item">
+                <a href="#" class="nav-link">About</a>
+            </li>
+             <li class="nav-item">
+                <a href="#" class="nav-link">Menu</a>
+            </li>
+             <li class="nav-item">
+                <a href="#" class="nav-link">Testimonials</a>
+            </li>
+             <li class="nav-item">
+                <a href="#" class="nav-link">Gallery</a>
+            </li>
+             <li class="nav-item">
+                <a href="#" class="nav-link">Contact</a>
+            </li>
+
+         </ul>
+         <button class="menu-btn" onclick="document.querySelector('.nav-menu').classList.toggle('open')">&#9776;</button>
+   </nav>
+</header>
+
+<main>
+   <!--hero section-->
+    <section class="hero-section">
+        <div class="section-content">
+            <div class="hero-details">
+                <h2 class="title">Daily Coffee</h2>
+                <h3 class="subtitle">Make your day great with our special 
+                    coffee! </h3>
+                    <p class="description">Welcome to our coffee paradise,where
+                        every bean tells a story and every cup sparks joy.</p>
+                        <div class="buttons">
+                            <a href="#" class="button order-now">Order Now</a>
+                            <a href="#" class="button contact-us">Contact Us</a>
+                        </div>
+                     </div>
+                     <div class="hero-image-wrapper">
+                        <img src="coffee 1.png"alt="Hero"
+                        class="hero-image">
+
+                     </div>
+        </div>
+    </section>
+    <!--about section-->
+    <section class="about-section" id="about" style="min-height: 100vh; display: flex; align-items: center; padding: 60px 0;">
+        <div class="section-content" style="display: flex; align-items: center;gap:60px">
+            <div class="about-image-wrapper" style="flex:0 0 400px;">
+                <img src="coffee about.jpg"alt="about"
+                class="about-image">
+
+            </div>
+            <div class="about-details">
+                <h2 class="section-title">About Us</h2>
+                <p>At Daily Coffee, we believe a great day starts with a great cup.
+                     What began as a simple passion for freshly roasted beans has grown into a warm,
+                      welcoming neighborhood spot where friends gather, ideas spark, and every guest feels at home.
+                       From our carefully sourced single-origin brews to our handcrafted lattes and freshly baked pastries,
+                        every detail is made to turn your daily coffee run into the best part of your routine.
+</p>
+            </div>
+        </div>
+    </section>
+    <!--menu section-->
+    <section class="menu section" id="menu">
+        <h2 clss="section-title">Our Menu</h2>
+        <div class="section-content">
+            <ul  class="menu-list">
+            <li class="menu-item">
+                <img src="hot-beverages.jpg"alt="Hot Beverages"
+                class="menu-image"/>
+                <div class="menu-details">
+                    <h3 class="name"> Hot Beverages</h3>
+                    <p class="text">Wide range of Steaming hot coffee to make
+                         you fresh and light. </p>
+                </div>
+             </li>
+             <li class="menu-item">
+                <img src="cold-beverages.jpg"alt="Hot Beverages"
+                class="menu-image"/>
+                <div class="menu-details">
+                    <h3 class="name"> Cold Beverages</h3>
+                    <p class="text">Creamy and frothy cold coffee to make you cool. </p>
+                </div>
+             </li>
+
+              <li class="menu-item">
+                <img src="refreshment.jpg"alt="Refreshment"
+                class="menu-image"/>
+                <div class="menu-details">
+                    <h3 class="name"> Refreshment</h3>
+                    <p class="text">Fruit and icy refreshing drink to make you  feel refreshed. </p>
+                </div>
+             </li>
+
+              <li class="menu-item">
+                <img src="special-combos.jpg"alt="Special Combos"
+                class="menu-image"/>
+                <div class="menu-details">
+                    <h3 class="name"> Special Combos</h3>
+                    <p class="text">Your favarite eating and drinking combations. </p>
+                </div>
+             </li>
+
+              <li class="menu-item">
+                <img src="dessert.jpg"alt="Dessert"
+                class="menu-image"/>
+                <div class="menu-details">
+                    <h3 class="name"> Dessert</h3>
+                    <p class="text">Stiate your plate and take you on a culinary treat.</p>
+                </div>
+             </li>
+
+              <li class="menu-item">
+                <img src="burger-frenchfries.jpg"alt="Burger & Frenchfries"
+                class="menu-image"/>
+                <div class="menu-details">
+                    <h3 class="name"> Burger & Frenchfries</h3>
+                    <p class="text">Quick bites to satisfy your small size hunger.</p>
+                </div>
+             </li>
+            
+
+            </ul>
+        </div>
+
+    </section>
+    <!--Testimonials-->
+    <section class="testimonial-section" id="testimonials">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="section-content">
+            <div class="section-container">
+                <ul class="Testimonials-list">
+                        <li class="testimonial">
+                            <img src="user-1.jpg" alt="User" class="user-image">
+                            <h3 class="name">Lisa</h3>
+                            <i class="feedback">"Great espresso blend! Smooth and bold flavor Fast Shipping too!"</i>
+                        </li>
+                        <li class="testimonial">
+                            <img src="user-2.jpg" alt="User" class="user-image">
+                            <h3 class="name">Ribeca</h3>
+                            <i class="feedback">"Excellent quality! Fresh beans and quick delivery.Highly recommend."</i>
+                        </li>
+                         <li class="testimonial">
+                            <img src="user-3.jpg" alt="User" class="user-image">
+                            <h3 class="name">Rishika</h3>
+                            <i class="feedback">"Fantastic mocha flavor.Fresh and aromatic.Quick shipping!"</i>
+                        </li>
+                         <li class="testimonial">
+                            <img src="user-4.jpg" alt="User" class="user-image">
+                            <h3 class="name">Harries</h3>
+                            <i class="feedback">"Best coffee I've tried! Smooth and flavorful.Arrived promptly."</i>
+                        </li>
+                         <li class="testimonial">
+                            <img src="user-5.jpg" alt="User" class="user-image">
+                            <h3 class="name">John</h3>
+                            <i class="feedback">"Loved the french roast.Perfectly balanced and rich.Will order again!"</i>
+                        </li>
+
+
+
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!--gallery section-->
+    <section class="gallery-section" id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery-list">
+
+    <img src="image-1.jpg" alt="omelette">
+    <img src="image-2.jpg" alt="Cold coffee">
+    <img src="image-3.jpg" alt="Chocolate coffee">
+    <img src="image-4.jpg" alt="Hot coffee">
+    <img src="image5.jpg" alt=" bread omelette">
+    <img src="image-6.jpg" alt="Refreshment">
+  </div>
+  
+</section>
+<!--contact-->
+<section class="contact-section" id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 123 Campsite Avenue,Wilderness, CA 98765</p>
+  <p>📞  456-780909</p>
+  <p>✉️ info@dailycoffeewebsite.com</p>
+  <form>
+    <input type="text" placeholder="Siva Bhargavi" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message" rows="4" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+</main>
+<footer>
+    <p> &copy;2026  Daily Coffee . All rights reserved.</p>
+    <p><a href="#">Back to top </a></p>
+</footer>
+
+</body>
+</html>
